@@ -23,7 +23,7 @@ import com.example.repository.ProductRepository;
  * Requires external MongoDB started via `docker-compose up`.
  */
 @SpringBootTest
-public class ProductServiceIT {
+class ProductServiceIT {
 
     private static final Logger logger = LoggerFactory.getLogger(ProductServiceIT.class);
 

@@ -112,7 +112,7 @@ class ProductServiceContainerIT {
         assertThat(cache).isNotNull();
         Cache.ValueWrapper wrapper = cache.get(nonExistentId);
         if (wrapper != null) {
-             assertThat(wrapper.get()).isNull();
+            assertThat(wrapper.get()).isNull();
         }
         logger.info("Verified cache does not contain a non-null product for ID: {}", nonExistentId);
     }

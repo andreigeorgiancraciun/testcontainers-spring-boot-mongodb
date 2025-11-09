@@ -19,7 +19,7 @@ import com.example.repository.ProductRepository;
 public class ProductService {
 
     private static final Logger log = LoggerFactory.getLogger(ProductService.class);
-    public static final String CACHE_NAME = "products"; 
+    public static final String CACHE_NAME = "products";
 
     private final ProductRepository productRepository;
 
@@ -61,8 +61,8 @@ public class ProductService {
     // We also need to evict potentially stale list caches (like findByCategory or findAll if cached).
     // Using @Caching allows combining multiple cache operations.
     @Caching(
-            put = { @CachePut(value = CACHE_NAME, key = "#result.id") }, // Update cache for this specific product ID
-            evict = { @CacheEvict(value = CACHE_NAME, key = "'all'", beforeInvocation = true) } // Example: Evict a potential 'all' key if you cached findAll()
+            put = {@CachePut(value = CACHE_NAME, key = "#result.id")}, // Update cache for this specific product ID
+            evict = {@CacheEvict(value = CACHE_NAME, key = "'all'", beforeInvocation = true)} // Example: Evict a potential 'all' key if you cached findAll()
             // Consider more targeted eviction for category cache if needed
     )
     public Optional<Product> updateProduct(String id, Product productDetails) {

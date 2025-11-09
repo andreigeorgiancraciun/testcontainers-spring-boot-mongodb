@@ -18,7 +18,7 @@ import static org.assertj.core.api.Assertions.assertThat;
 
 @DataMongoTest
 @Testcontainers
-public class ProductRepositoryContainerIT {
+class ProductRepositoryContainerIT {
 
     @Container
     static MongoDBContainer mongoDBContainer =

@@ -6,7 +6,7 @@ import org.springframework.cache.annotation.EnableCaching;
 
 /**
  * Main application class for the Spring Boot MongoDB Demo.
- * Enables Spring Boot auto-configuration and component scanning.
+ * Enables Spring Boot autoconfiguration and component scanning.
  * Enables Spring's caching mechanism.
  */
 @SpringBootApplication
